@@ -95,6 +95,8 @@ test("trim values and preserve business text literally", () => {
 
 test("starter concurrency parameter contracts are policy-specific", () => {
   const base = { "src$": "requests", sel: "search" }
+  assert.ok(validateConcurrencyParameters("CON.Unknown", base).length)
+  assert.ok(validateConcurrencyParameters("COO.Latest", base).length)
   for (const strategy of ["CON.Overlap","CON.Latest","CON.Queue","CON.Ignore"]) {
     assert.deepEqual(validateConcurrencyParameters(strategy, base), [])
     assert.ok(validateConcurrencyParameters(strategy, { sel: "search" }).length)

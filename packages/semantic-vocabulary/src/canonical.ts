@@ -446,12 +446,13 @@ export const concurrencyProjectionParameters = {
 }>
 
 export const validateConcurrencyParameters = (
-  strategy: StrategyOf<"CON">,
+  strategy: string,
   raw: unknown
 ): readonly string[] => {
   if (typeof raw !== "object" || raw === null || Array.isArray(raw))
     return ["Expected a parameter record."]
   const record = raw as Record<string, unknown>
+  if (!isStrategyOf("CON", strategy)) return ["Unknown concurrency strategy: " + strategy]
   const schema = concurrencyProjectionParameters[strategy]
   const allowed: readonly string[] = [...schema.required, ...schema.optional]
   const diagnostics: string[] = []
