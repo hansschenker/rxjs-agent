@@ -37,7 +37,7 @@ The BDD-to-obligation branch is separate from code construction: otherwise a tes
 
 ## 2. BDD is the business input language
 
-Use standard Given / When / Then / And / But syntax for the first release. A reactive While construct is a possible future extension, not standard Gherkin; encode active-state conditions with Given until its grammar and semantics are specified.
+Use standard Gherkin syntax unchanged. RIL has a controlled user-facing representation: the 13 predefined Reactive Gherkin sentence patterns from M01. The user selects a pattern and fills its placeholders. Reactive meanings are attached to fixed phrases, not new Gherkin keywords. A typed behavioral AST, standard parser adapter and Cucumber verification are later milestones. See the [authoritative project plan](https://github.com/hansschenker/rxjs-agent-plan) and [M01](docs/milestones/m01-semantic-vocabulary.md).
 
 | BDD | Interpretation |
 | --- | --- |

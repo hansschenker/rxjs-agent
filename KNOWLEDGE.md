@@ -4,6 +4,7 @@ The RxJS Agent integrates previous investigations instead of recreating them. Th
 
 | Project | Role in the Agent |
 | --- | --- |
+| [rxjs-behavioral-language](https://github.com/hansschenker/rxjs-behavioral-language) | Reactive BDD, Gherkin semantics, behavioral AST, evidence, registry, Pipeline Plan and traceability; conceptual source |
 | [rxjs-bdd](https://github.com/hansschenker/rxjs-bdd) | Behavioral input language and specification patterns |
 | [rxjs-vocabulary](https://github.com/hansschenker/rxjs-vocabulary) | Canonical Topology, Family, Strategy, Parameterization |
 | [rxjs-tdt](https://github.com/hansschenker/rxjs-tdt) | Typed structural reasoning |

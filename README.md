@@ -26,7 +26,7 @@ flowchart TD
   V -->|"fail or unresolved"| A
 ```
 
-The Agent is more than a code generator: its purpose is explainable, knowledge-guided construction and verification. This repository starts as a vision and integration roadmap, **not a functioning autonomous agent**.
+The Agent is more than a code generator: its purpose is explainable, knowledge-guided construction and verification. This repository contains the initial M01 Semantic Vocabulary implementation, **not a functioning autonomous agent**. The authoritative plan is [rxjs-agent-plan](https://github.com/hansschenker/rxjs-agent-plan).
 
 ## Why this project exists
 
@@ -73,6 +73,15 @@ The prototype RST version 0.1.0 at [commit 39930c3](https://github.com/hansschen
 | Consumption | 1 → 0 | Connect sinks and apply effects |
 
 Keep value transformation, shape transformation and behavioral policies distinct. Explicitly distinguish cold descriptions, shared runtime connections, control ports and physical cancellation.
+
+## M01 — Semantic Vocabulary
+
+The business user selects one of 13 predefined Reactive Gherkin sentences and fills in its placeholders. The typed registry provides semantic hints linked to the pinned canonical vocabulary; it does not select operators. See the [M01 specification and user sentence template](docs/milestones/m01-semantic-vocabulary.md) and [checkout example](examples/checkout-intention.feature).
+
+```sh
+npm install
+npm test
+```
 
 ## Explore the design
 
