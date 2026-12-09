@@ -1,6 +1,6 @@
 # RxJS Agent — Development Roadmap
 
-The authoritative architecture, decisions, milestone objectives and acceptance criteria are maintained in [rxjs-agent-plan](https://github.com/hansschenker/rxjs-agent-plan). This repository contains the implementation.
+The authoritative architecture, decisions, milestone objectives and acceptance criteria are maintained in [rxjs-construction-engine-plan](https://github.com/hansschenker/rxjs-construction-engine-plan). This repository contains the implementation.
 
 The original roadmap is preserved in Git history; the current M01–M09 numbering supersedes it.
 
